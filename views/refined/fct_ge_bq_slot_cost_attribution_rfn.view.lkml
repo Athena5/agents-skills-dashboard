@@ -198,4 +198,10 @@ view: +fct_ge_bq_slot_cost_attribution {
     filters: [is_failed_job: "yes"]
     value_format_name: decimal_0
   }
+
+  measure: distinct_job_ids_count {
+    hidden: yes
+    type: count_distinct
+    sql: ${job_id} ;;
+  }
 }

@@ -586,6 +586,12 @@ view: +view_agent_governance_summary {
     value_format_name: decimal_0
   }
 
+  measure: distinct_agent_ids_count {
+    hidden: yes
+    type: count_distinct
+    sql: ${agent_id} ;;
+  }
+
   # --- 4. Sets ---
   set: core_governance_fields {
     fields: [
