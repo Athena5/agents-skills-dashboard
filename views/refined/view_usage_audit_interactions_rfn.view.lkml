@@ -248,4 +248,10 @@ view: +view_usage_audit_interactions {
       url: "@{VIZ_COLUMN_CHART}{{ link }}&fields=view_usage_audit_interactions.model_name,view_usage_audit_interactions.total_input_tokens_sum,view_usage_audit_interactions.total_output_tokens_sum&sorts=view_usage_audit_interactions.total_input_tokens_sum+desc&limit=15&vis_config={{ vis_config | encode_uri }}&toggle=dat,pik,vis"
     }
   }
+
+  measure: distinct_event_ids_count {
+    hidden: yes
+    type: count_distinct
+    sql: ${event_id} ;;
+  }
 }

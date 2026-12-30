@@ -114,4 +114,10 @@ view: +dim_gemini_agent_permissions {
     filters: [member_type: "DOMAIN,ALL_USERS"]
     value_format_name: decimal_0
   }
+
+  measure: distinct_permission_ids_count {
+    hidden: yes
+    type: count_distinct
+    sql: ${permission_id} ;;
+  }
 }
